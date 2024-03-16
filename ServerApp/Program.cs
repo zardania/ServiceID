@@ -25,8 +25,8 @@ namespace ServiceID_email
                 }
                 catch (WebException ex)
                 {
-                    string from = "danzardan@gmail.com";
-                    string password = "trwa udft celk rimo";
+                    string from = "service@id.com";
+                    string password = "12345";
 
                     MailMessage message = new MailMessage(from, email);
                     message.Subject = "Ваш ID освободился!";
